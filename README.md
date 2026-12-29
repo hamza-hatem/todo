@@ -15,8 +15,3 @@ A simple, clean to-do list web app for managing daily tasks.
 - HTML
 - CSS
 - JavaScript
-
-## Getting Started
-1. Clone the repository:
-   ```bash
-   git clone [https://github.com/hamza-hatem/todo.git](https://github.com/hamza-hatem/todo.git)
